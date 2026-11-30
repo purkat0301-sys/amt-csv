@@ -1,0 +1,6 @@
+4 line(s), 3 document(s): 5 error(s), 0 warning(s)
+  WIDGET-A: error: amount-mismatch: lines.csv row 1: qty 2 x price 12.50 = 25.00, amount is 24.00
+  INV-100: error: total-mismatch: lines sum to 36.00, invoices.csv total is 37.00
+  INV-101: error: total-mismatch: lines sum to 12.50, invoices.csv total is 10.00
+  INV-102: error: unused-total: invoices.csv: no lines in lines.csv
+  INV-103: error: missing-total-row: lines sum to 6.00, not in invoices.csv
