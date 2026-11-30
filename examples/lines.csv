@@ -1,0 +1,5 @@
+invoice_id,sku,qty,unit_price,amount
+INV-100,WIDGET-A,2,12.50,24.00
+INV-100,WIDGET-B,4,3.00,12.00
+INV-101,WIDGET-A,1,12.50,12.50
+INV-103,WIDGET-C,3,2.00,6.00
